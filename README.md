@@ -14,7 +14,7 @@ Technologies: HTML, CSS, JavaScript, PHP, SQL.
 
 Web development fundamentals, dynamic websites and database integration.
 
-View Web Technologies Project
+[View Web Technologies Project](https://github.com/Syllabeer1/web-technologies-coursework)
 
 2. JavaScript & UX
 
@@ -22,7 +22,7 @@ Technologies: JavaScript, HTML, CSS.
 
 Interactive web development, user experience and user interface design.
 
-View JavaScript & UX Project
+[View JavaScript & UX Project](https://github.com/Syllabeer1/javascript-ux-coursework)
 
 3. C# Programming
 
@@ -30,7 +30,7 @@ Technology: C#.
 
 Object-oriented programming, software design and programming fundamentals.
 
-View C# Project
+[View C# Project](https://github.com/Syllabeer1/Csharp-coursework)
 
 4. Python Programming
 
@@ -38,7 +38,7 @@ Technology: Python.
 
 Programming fundamentals, algorithms, debugging and problem-solving.
 
-View Python Project
+[View Python Project](https://github.com/bth-python/python-kafr26)
 
 Education
 
