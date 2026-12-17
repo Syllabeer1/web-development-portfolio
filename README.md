@@ -38,7 +38,7 @@ Technology: Python.
 
 Programming fundamentals, algorithms, debugging and problem-solving.
 
-[View Python Project](https://github.com/bth-python/python-kafr26)
+[View Python Project](https://github.com/Syllabeer1/python-coursework)
 
 Education
 
